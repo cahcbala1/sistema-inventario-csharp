@@ -1,0 +1,29 @@
+# Salidas de compilación
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Bases de datos locales
+*.mdf
+*.ldf
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+
+# Archivos temporales de Word
+~$*

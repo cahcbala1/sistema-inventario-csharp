@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Inventario.Presentacion/Inventario.Presentacion.csproj" />
+  <Project Path="Inventario.Datos/Inventario.Datos.csproj" />
+</Solution>
